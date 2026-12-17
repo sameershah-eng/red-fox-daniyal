@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <linearGradient id="rfBg" x1="0" y1="0" x2="800" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F2EFEA"/>
+      <stop offset="100%" stop-color="#E4DFD8"/>
+    </linearGradient>
+    <pattern id="rfGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#D5CFC6" stroke-width="0.75"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="600" fill="url(#rfBg)"/>
+  <rect width="800" height="600" fill="url(#rfGrid)"/>
+  <circle cx="400" cy="285" r="56" stroke="#901C20" stroke-width="10" opacity="0.85"/>
+  <path d="M368 258L382 234L400 254L418 234L432 258L438 292L400 322L362 292L368 258Z" fill="#0B0A0A" opacity="0.85"/>
+  <text x="400" y="388" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="600" letter-spacing="4" fill="#5F5E5E">REDFOX ARCHITECTURAL STUDIO</text>
+</svg>

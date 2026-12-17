@@ -1,0 +1,23 @@
+{
+  "name": "RedFox | Architectural Hardware, Interiors & Contracting Karachi",
+  "short_name": "RedFox",
+  "description": "Precision architectural hardware, bespoke joinery, stone fixtures, and turnkey engineering in Karachi.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF9F7",
+  "theme_color": "#901C20",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "RedFox",
+  "description": "RedFox Engineers, Architects & Contractors in Karachi — bespoke architectural hardware, luminaires, stone fixtures, and interior joinery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

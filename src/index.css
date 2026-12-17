@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+:root {
+  --rf-ink: #0b0a0a;
+  --rf-obsidian: #161414;
+  --rf-crimson: #901c20;
+  --rf-crimson-deep: #6b2023;
+  --rf-crimson-bright: #b3252a;
+  --rf-chalk: #faf9f7;
+  --rf-stone: #f2efea;
+  --rf-border: #e4dfd8;
+  --rf-slate: #5f5e5e;
+}
+
+@layer base {
+  html {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    background-color: var(--rf-chalk);
+    color: var(--rf-ink);
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+    background-color: var(--rf-chalk);
+    color: var(--rf-ink);
+  }
+
+  h1,
+  h2,
+  .font-display {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+  }
+
+  .font-mono-num {
+    font-family: 'JetBrains Mono', ui-monospace, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.rf-gradient-accent {
+  background: linear-gradient(135deg, #901c20 0%, #6b2023 100%);
+}
+
+.rf-gradient-accent:hover {
+  background: linear-gradient(135deg, #a82126 0%, #7d2327 100%);
+}
+
+.rf-gradient-text {
+  background: linear-gradient(135deg, #901c20 0%, #c93b3f 55%, #6b2023 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.rf-hero-scrim {
+  background: linear-gradient(
+    90deg,
+    rgba(11, 10, 10, 0.88) 0%,
+    rgba(11, 10, 10, 0.62) 48%,
+    rgba(11, 10, 10, 0.25) 100%
+  );
+}
+
+.rf-focus-ring:focus-visible {
+  outline: 2px solid #901c20;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
